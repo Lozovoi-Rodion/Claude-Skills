@@ -11,13 +11,14 @@
 ## Prompt
 
 ```
-[PASTE CONFIRMED PRODUCT BRIEF FROM THE PRODUCT BRIEF STEP]
+Read my product website for tone and brand: [PRODUCT URL]
 
----
+**Product in one sentence:** [What it does and who it's for]
+**Pricing / trial model:** [e.g. 14-day free trial, then €X/month]
+**Main competitors:** [1–2 alternatives people would compare you to]
+**Brand voice:** [e.g. Direct and no-fluff / Friendly and approachable / Technical and precise]
 
 Write a complete landing page copy brief for [PRODUCT NAME].
-
-Read the website for tone and brand: [PRODUCT URL]
 
 This page has one job: turn an ad click into a demo booking.
 

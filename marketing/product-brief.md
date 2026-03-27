@@ -2,7 +2,7 @@
 
 **What it produces:** A structured one-page summary of your product — who it's for, how it makes money, how customers find and buy it, what competitors exist, and what your brand sounds like.
 
-**When to use:** After ICP Discovery is done and you know who your target customers are.
+**When to use:** Any time you need a master context document — whether you've done ICP Discovery first or you're starting with existing customer knowledge.
 
 **Recommended model:** claude-sonnet-4-6
 
@@ -17,9 +17,9 @@ Read my product website: [PRODUCT URL]
 
 Here is additional context that isn't on the website:
 
-**My target customers (from ICP Discovery):**
-[Paste the ICP output from the previous step, or summarise:
-name of customer type, their main pain point, status (Active = targeting now / On Hold = later)]
+**My target customers:**
+[Who are you going after? Name each customer type, their main pain point, and status:
+Active = targeting now / On Hold = later. Even rough notes work — e.g. "Ops managers at 20–100 person logistics companies, pain: manual reporting"]
 
 **How a customer goes from ad to paying:**
 [Describe the full journey step by step.

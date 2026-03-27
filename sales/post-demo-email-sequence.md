@@ -13,9 +13,11 @@
 ## Prompt
 
 ```
-[PASTE CONFIRMED PRODUCT BRIEF FROM THE PRODUCT BRIEF STEP]
+Read my product: [PRODUCT URL]
 
----
+**Product in one sentence:** [What it does and who it's for]
+**Pricing / trial model:** [e.g. 14-day free trial, then €X/month]
+**Main competitor or alternative:** [What they'd use instead]
 
 Write a 5-email follow-up sequence for [PRODUCT NAME] after a demo call.
 

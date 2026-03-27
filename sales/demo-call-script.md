@@ -11,17 +11,15 @@
 ## Prompt
 
 ```
-[PASTE CONFIRMED PRODUCT BRIEF FROM THE PRODUCT BRIEF STEP]
+Read my product: [PRODUCT URL]
 
----
+**Product in one sentence:** [What it does and who it's for]
+**Customer this script is for:** [Job title, company size, main pain point]
+**Who's running the demo:** [Founder / Sales rep]
+**Goal of the call:** [e.g. Start a free trial / Agree to a paid plan]
+**Pricing / trial model:** [e.g. 14-day free trial, then €X/month]
 
 Write a 30-minute demo call script for [PRODUCT NAME].
-
-Read the product for context: [PRODUCT URL]
-
-Who this version is for: [CUSTOMER PROFILE NAME AND JOB TITLE]
-Who's running the demo: [Founder / Sales rep]
-What we want them to do by the end of the call: [e.g. Start a free trial / Agree to a paid plan]
 
 The 3 moments in the product that make people say "oh, that's clever" or "I need this":
 1. [Describe briefly — e.g. "When they see how fast the CV filtering works"]

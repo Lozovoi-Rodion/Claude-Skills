@@ -13,14 +13,17 @@
 ## Prompt
 
 ```
-[PASTE CONFIRMED PRODUCT BRIEF FROM THE PRODUCT BRIEF STEP]
+Read website for brand colours: [PRODUCT URL]
 
----
+**Product name:** [PRODUCT NAME]
+**Active ICPs:** [Names only, e.g. "Head of Talent, Operations Manager"]
+**Deferred ICPs:** [Names only, or "none"]
+**Primary conversion event (Meta pixel):** [e.g. Schedule / Lead / CompleteRegistration]
+**CTA text on all ads:** [e.g. "Book a Demo Call →"]
 
 Build a Meta Ads Creative Tracker as a formatted Excel workbook (.xlsx).
 
-Read the website for brand colours: [PRODUCT URL]
-Use those colours for the header rows and customer profile colour coding.
+Use the website brand colours for the header rows and customer profile colour coding.
 
 Structure:
 - Active customer profiles (targeting now): [LIST NAMES] — [NUMBER] total

@@ -26,7 +26,11 @@ When you run Meta ads, you're running a live experiment: which customer types re
 ## Prompt
 
 ```
-[PASTE CONFIRMED PRODUCT BRIEF FROM THE PRODUCT BRIEF STEP]
+Read my product: [PRODUCT URL]
+
+**Product in one sentence:** [What it does and who it's for]
+**ICPs I was targeting:** [List names and their main pain points]
+**Conversion goal:** [e.g. Demo booking / Free trial signup]
 
 ---
 

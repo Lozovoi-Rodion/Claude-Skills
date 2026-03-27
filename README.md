@@ -64,6 +64,7 @@ These 5 skills work as a system — run them in order for best results.
 |-------|-------------|-------------|
 | [Commercial Proposal Generator](./clickup/commercial-proposal-generator.md) | Turns your discovery call notes into a full, personalized ClickUp implementation proposal — 19 structured slides ready to review and send | Right after a sales call. Paste your notes, get a proposal back. |
 | [Bottleneck Analyzer](./clickup/bottleneck-analyzer.md) | Connects to your ClickUp workspace and generates a team health report — who's overloaded, what's stuck, department breakdown, 2-week comparison, and recommendations | Weekly or before planning sessions. Requires ClickUp MCP connected. |
+| [ClickUp Feature Creator](./clickup/clickup-feature-creator/SKILL.md) | Turns a feature idea into one EPIC ticket and 4–7 Feature tickets in ClickUp — with descriptions, acceptance criteria, and dependencies set up correctly. Runs a 4-phase workflow: discovery → planning → drafting → creation | Before starting any non-trivial feature. Requires ClickUp MCP connected. |
 
 ### design/ — Brand & Creatives
 
@@ -81,6 +82,18 @@ These two skills work as a pair — brand-creatives for brand rules, design-syst
 | Skill | What it does | When to use |
 |-------|-------------|-------------|
 | [Meta → Outbound Loop](./others/gtm-meta-outbound-loop.md) | Takes your real ad performance data and rewrites your cold outreach strategy around it — right customer, right pain point, right opening line | After every 14-day ad sprint. Turns paid results into smarter outreach. |
+
+### b2b-gtm-launch/ — GTM Launch Orchestrator (Claude Code skill)
+
+> **Claude Code users only.** This is an installable skill that orchestrates all 7 GTM steps in sequence — it reads each prompt file automatically and guides you through the system without copy-pasting prompts manually.
+
+| Skill | What it does | When to use |
+|-------|-------------|-------------|
+| [B2B GTM Launch](./b2b-gtm-launch/SKILL.md) | Full 7-step GTM launch system as a single Claude Code skill — tells you which prompt to run, fills in your context, reminds you to review before moving on, and handles the Meta → Outbound re-entry loop | When you want to run the full GTM system hands-free. Start here if you're on Claude Code. |
+
+The skill includes:
+- `prompts/` — the 7 sequential prompt files (one per step)
+- `references/meta-outbound-loop.md` — instructions for rewriting outbound after the first ad sprint
 
 ---
 

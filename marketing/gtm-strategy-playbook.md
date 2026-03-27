@@ -13,7 +13,19 @@
 ## Prompt
 
 ```
-[PASTE CONFIRMED PRODUCT BRIEF FROM THE PREVIOUS STEP]
+Read my product website: [PRODUCT URL]
+
+**Product in one sentence:** [What it does and who it's for]
+**Active ICPs (targeting now):** [Name, job title, company size, main pain — one line each]
+**Deferred ICPs (Wave 2):** [Same format, or "none"]
+**How a customer goes from ad to paying:** [Step-by-step funnel, e.g. Ad → Landing page → Demo booking → Trial → Paid]
+**Pricing:** [Plans and prices, or "TBD"]
+**Budget for first sprint:** [Total + duration, e.g. €1,200 over 14 days]
+**Ad platform:** [Meta / LinkedIn / Google]
+**Geography — Tier A:** [Priority countries]
+**Geography — Tier B:** [Secondary countries, or "none"]
+**Primary conversion event:** [e.g. Demo booking / Free trial signup]
+**Main competitors:** [1–3 alternatives]
 
 ---
 
