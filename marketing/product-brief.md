@@ -51,5 +51,3 @@ Flag anything that seems inconsistent or missing.
 - Don't move to the GTM Strategy Playbook until this brief is confirmed and correct
 
 ---
-
-*Part of the B2B SaaS GTM Launch Handbook by [Byte&Kite](https://bytekite.com)*

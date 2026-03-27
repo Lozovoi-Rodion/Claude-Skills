@@ -48,5 +48,3 @@ Write every line in full — not bullet points. Format it to be easy to read on 
 - After your first real demo, note which objections actually came up and update the script
 
 ---
-
-*Part of the B2B SaaS GTM Launch Handbook by [Byte&Kite](https://bytekite.com)*

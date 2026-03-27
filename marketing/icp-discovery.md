@@ -57,5 +57,3 @@ Based on this, please:
 - Run this **before** Product Brief
 
 ---
-
-*Part of the B2B SaaS GTM Launch Handbook by [Byte&Kite](https://bytekite.com)*

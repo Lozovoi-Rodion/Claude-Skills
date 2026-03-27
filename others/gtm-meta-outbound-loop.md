@@ -72,5 +72,3 @@ Specifically:
 - This prompt connects what you learn in the Meta Ads Tracker (Skill 3) with the GTM Playbook's cold outreach section (Part 6)
 
 ---
-
-*Part of the B2B SaaS GTM Launch Handbook by [Byte&Kite](https://bytekite.com)*

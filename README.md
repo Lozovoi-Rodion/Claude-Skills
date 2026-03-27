@@ -5,19 +5,7 @@ Built after our team passed Claude certifications and ran a retrospective on wha
 
 ---
 
-## Installation
-
-### Claude Code users
-
-If you use [Claude Code](https://claude.ai/code), install all skills from this repo in one command:
-
-```bash
-claude skills install https://github.com/YOUR_USERNAME/YOUR_REPO_NAME
-```
-
-This makes the skills available as slash commands directly inside Claude Code (e.g. `/icp-discovery`, `/demo-call-script`).
-
-### Everyone else (any Claude)
+## How to use
 
 Most skills in this repo are plain prompt templates — no installation needed.
 

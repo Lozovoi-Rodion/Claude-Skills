@@ -70,5 +70,3 @@ Implementation: Write a Python script using the `openpyxl` library that builds t
 - Then run the Meta → Outbound Loop skill to rewrite your outreach strategy using this real data
 
 ---
-
-*Part of the B2B SaaS GTM Launch Handbook by [Byte&Kite](https://bytekite.com)*

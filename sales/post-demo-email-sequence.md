@@ -58,5 +58,3 @@ Write every email in full — no outlines or bullet-point summaries.
 - After a few real demos, read the replies to Email 5 carefully — they often reveal the real objection that held people back
 
 ---
-
-*Part of the B2B SaaS GTM Launch Handbook by [Byte&Kite](https://bytekite.com)*
